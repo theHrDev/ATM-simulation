@@ -5,3 +5,10 @@ class User:
         self.pin = pin
         self.balance = balance
         self.transactions = []
+
+
+class Transaction:
+    def __init__(self, t_type, amount, timestamp):
+        self.t_type = t_type
+        self.amount = amount
+        self.timestamp = timestamp
